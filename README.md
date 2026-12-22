@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Muhamed Salih 👋
 
-<!--
-**muhamedsalih/muhamedsalih** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year B.Tech ECE student at SRM University, Chennai.
+I'm exploring where electronics and programming meet, and building my skills through hands-on learning.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Programming:** C, C++, Python (intermediate)
+- **Tools:** MATLAB, EasyEDA, LTspice
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently
+- Pursuing B.Tech in Electronics and Communication Engineering
+- Exploring different career paths in electronics and software
+- Working towards my first projects
+
+## 🏅 Membership
+- ISTE Student Member
+
+## 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/muhamedsalih)
